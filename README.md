@@ -19,5 +19,4 @@ A modern and responsive To-Do List web app for organizing daily tasks efficientl
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/SriJainthu/FE-TO-DO-LIST-APPLICATION.git
-   cd FE-TO-DO-LIST-APPLICATION
+https://github.com/harinatht2006-lgtm/To-do-application
